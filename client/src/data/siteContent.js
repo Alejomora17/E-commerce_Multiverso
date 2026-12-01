@@ -58,7 +58,7 @@ export const vision = {
 export const inspiration = {
     title: "Nuestra inspiración",
     text:
-        "[PENDIENTE] Multiverso existe gracias a ellos. Su forma de ver el mundo nos enseñó que cada persona es un universo distinto que merece ser comprendido y cuidado.",
+        "Santiago y Yann Camilo son el corazón de Multiverso. Por ellos aprendimos que quien cuida también necesita ser cuidado, y que una vida en torno a la discapacidad también puede ser una vida feliz.",
     kids: [
         {
             name: "Santiago Morales Vega",
