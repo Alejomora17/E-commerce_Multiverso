@@ -81,7 +81,9 @@ const Home = () => {
                             <div className="founder-card__body">
                                 <strong className="founder-card__name">{person.name}</strong>
                                 <span className="founder-card__role">{person.role}</span>
-                                {person.message && <p>{person.message}</p>}
+                                {[].concat(person.message || []).map((text, j) => (
+                                    <p key={j}>{text}</p>
+                                ))}
                                 {person.quote && (
                                     <blockquote className="founder-card__quote">
                                         “{person.quote}”

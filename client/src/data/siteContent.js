@@ -85,10 +85,14 @@ export const founders = {
             name: "Leidy Miled Vega Mojica",
             role: "Fundadora",
             photo: "/images/fundadora-leidy-vega.jpg",
-            message:
-                "Soy madre de dos niños con discapacidad y cuidadora desde hace 21 años. He pasado por muchos momentos en mi vida: estar sumergida por completo en diagnósticos, clínicas y terapias; muchos años en casa cuidando y, últimamente, trabajando sin dejar de lado mi rol de madre y cuidadora. Así que sé lo que significa cuidar, pero también sé que quien cuida necesita ser cuidado. Por esto existe Multiverso.",
+            // Cada elemento de la lista es un párrafo
+            message: [
+                "Soy madre de dos niños con discapacidad y cuidadora desde hace 21 años. A lo largo de este camino he vivido muchas etapas: años completamente dedicada a diagnósticos, clínicas y terapias; mucho tiempo en casa cuidando de mis hijos y, más recientemente, trabajando y desarrollando otros proyectos, sin dejar de lado mi rol de madre y cuidadora.",
+                "Por eso sé lo que significa cuidar. Sé del amor, la entrega y los retos que implica, pero también he aprendido algo muy importante: quien cuida también necesita ser cuidado.",
+                "De esa experiencia, y de entender que no tenemos por qué vivir este camino solos, nace Multiverso: un espacio para acompañar, apoyar y crear nuevas posibilidades para quienes cuidan.",
+            ],
             quote:
-                "Una vida en torno a la discapacidad también puede ser una vida feliz. La mía tiene retos, caos, mucho amor y, sobre todo, infinitas razones para sonreír.",
+                "Porque una vida en torno a la discapacidad también puede ser una vida feliz. La mía tiene retos, caos, mucho amor y, sobre todo, infinitas razones para sonreír. 🩷🩵",
         },
         {
             name: "Germán Augusto Vega Mojica",
