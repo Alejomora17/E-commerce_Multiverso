@@ -82,6 +82,15 @@ export const founders = {
         // Cada fundador: foto, nombre, rol, su mensaje y una frase opcional.
         // Para agregar otro, copia un bloque { ... } completo.
         {
+            name: "Leidy Miled Vega Mojica",
+            role: "Fundadora",
+            photo: "/images/fundadora-leidy-vega.jpg",
+            message:
+                "Soy madre de dos niños con discapacidad y cuidadora desde hace 21 años. He pasado por muchos momentos en mi vida: estar sumergida por completo en diagnósticos, clínicas y terapias; muchos años en casa cuidando y, últimamente, trabajando sin dejar de lado mi rol de madre y cuidadora. Así que sé lo que significa cuidar, pero también sé que quien cuida necesita ser cuidado. Por esto existe Multiverso.",
+            quote:
+                "Una vida en torno a la discapacidad también puede ser una vida feliz. La mía tiene retos, caos, mucho amor y, sobre todo, infinitas razones para sonreír.",
+        },
+        {
             name: "Germán Augusto Vega Mojica",
             role: "Fundador",
             photo: "/images/fundador-german-vega.jpg",
