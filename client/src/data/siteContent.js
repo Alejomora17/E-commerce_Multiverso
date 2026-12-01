@@ -76,16 +76,20 @@ export const inspiration = {
 /* ---------- Fundadores y su mensaje ---------- */
 export const founders = {
     title: "Nuestros fundadores",
-    // Mensaje que dejaron por escrito (cada elemento es un párrafo)
-    message: [
-        "[PENDIENTE] Pegar aquí el mensaje escrito de los fundadores.",
-    ],
-    messageSignature: "— Fundadores de Multiverso",
+    // Mensaje grupal opcional (déjalo vacío [] si no hay)
+    groupMessage: [],
     people: [
-        // Agrega o quita personas copiando un bloque { ... }
-        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-1.jpg" },
-        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-2.jpg" },
-        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-3.jpg" },
+        // Cada fundador: foto, nombre, rol, su mensaje y una frase opcional.
+        // Para agregar otro, copia un bloque { ... } completo.
+        {
+            name: "Germán Augusto Vega Mojica",
+            role: "Fundador",
+            photo: "/images/fundador-german-vega.jpg",
+            message:
+                "Mi vocación es servir; mi manera, hacer que las cosas pasen. Por eso estoy en Multiverso.",
+            quote:
+                "La inteligencia es la capacidad de resolver problemas; la sabiduría es la capacidad de saber qué problemas vale la pena resolver.",
+        },
     ],
 };
 

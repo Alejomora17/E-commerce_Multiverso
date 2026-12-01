@@ -74,24 +74,31 @@ const Home = () => {
                 <span className="eyebrow">Equipo</span>
                 <h2 className="section__title">{founders.title}</h2>
 
-                <div className="founders-grid">
+                <div className="founders-list">
                     {founders.people.map((person, i) => (
-                        <figure key={i} className="founder-card">
+                        <article key={i} className="founder-card page-card">
                             <Photo src={person.photo} alt={person.name} className="photo--round" />
-                            <figcaption>
-                                <strong>{person.name}</strong>
-                                <span>{person.role}</span>
-                            </figcaption>
-                        </figure>
+                            <div className="founder-card__body">
+                                <strong className="founder-card__name">{person.name}</strong>
+                                <span className="founder-card__role">{person.role}</span>
+                                {person.message && <p>{person.message}</p>}
+                                {person.quote && (
+                                    <blockquote className="founder-card__quote">
+                                        “{person.quote}”
+                                    </blockquote>
+                                )}
+                            </div>
+                        </article>
                     ))}
                 </div>
 
-                <blockquote className="founders-message page-card">
-                    {founders.message.map((p, i) => (
-                        <p key={i}>{p}</p>
-                    ))}
-                    <footer>{founders.messageSignature}</footer>
-                </blockquote>
+                {founders.groupMessage.length > 0 && (
+                    <blockquote className="founders-message page-card">
+                        {founders.groupMessage.map((p, i) => (
+                            <p key={i}>{p}</p>
+                        ))}
+                    </blockquote>
+                )}
             </section>
 
             <section className="section cta">
