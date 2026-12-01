@@ -1040,3 +1040,7 @@ html {
 .accounts-grid {
     grid-template-columns: repeat(auto-fit, minmax(300px, 520px));
 }
+
+.photo--kid img {
+    object-position: center top;
+}

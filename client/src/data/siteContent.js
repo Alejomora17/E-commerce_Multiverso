@@ -25,7 +25,7 @@ export const site = {
 
 export const hero = {
     eyebrow: "Fundación Multiverso",
-    title: "Cada persona es un universo. Juntos cuidamos de todos.",
+    title: "Cuidamos a quienes siempre cuidan.",
     text:
         "Somos una fundación que acompaña a cuidadores, niños y personas con discapacidad, y a sus familias, para que nadie tenga que recorrer este camino solo.",
     // Tarjeta destacada a la derecha del inicio
