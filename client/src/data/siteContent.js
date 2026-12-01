@@ -95,6 +95,18 @@ export const founders = {
                 "Porque una vida en torno a la discapacidad también puede ser una vida feliz. La mía tiene retos, caos, mucho amor y, sobre todo, infinitas razones para sonreír. 🩷🩵",
         },
         {
+            name: "Camilo Alejandro Morales Torres",
+            role: "Fundador",
+            photo: "/images/fundador-camilo-morales.jpg",
+            message: [
+                "Quizás nuestras historias sean diferentes, pero hay algo que nos une: el amor y la lucha por quienes amamos y cuidamos.",
+                "Hoy también necesitamos pensar en nosotros, en nuestros sueños, nuestro bienestar y en las oportunidades para crecer, emprender y aportar a la economía de nuestros hogares.",
+                "Porque quienes cuidamos también merecemos ser cuidados, tener oportunidades y construir nuestro propio futuro.",
+                "Soy padre cuidador de dos hijos con discapacidad. Ellos no eligieron su condición, yo tampoco elegí este camino; simplemente nos correspondió recorrerlo juntos. Durante mucho tiempo me pregunté «¿por qué a nosotros?». Hoy he aprendido a preguntarme «¿para qué?». Y en esa respuesta encontré un propósito: transformar nuestra historia en oportunidades para otras familias.",
+            ],
+            quote: "",
+        },
+        {
             name: "Germán Augusto Vega Mojica",
             role: "Fundador",
             photo: "/images/fundador-german-vega.jpg",
