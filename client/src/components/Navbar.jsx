@@ -1,15 +1,13 @@
 import { Link, NavLink } from "react-router";
-import { useCart } from "../context/CartContext";
+import { site } from "../data/siteContent";
 
 const Navbar = () => {
-    const { cartCount } = useCart();
-
     return (
         <header className="navbar">
             <Link to="/" className="navbar__brand">
                 <img
-                    src="/logo-multiverso.png"
-                    alt="Logo Fundación Multiverso"
+                    src={site.logo}
+                    alt={`Logo ${site.name}`}
                     className="navbar__logo"
                     onError={(event) => {
                         event.currentTarget.style.display = "none";
@@ -19,16 +17,13 @@ const Navbar = () => {
             </Link>
 
             <nav className="navbar__links">
-                <NavLink to="/">Inicio</NavLink>
-                <NavLink to="/fundacion">Fundación</NavLink>
-                <NavLink to="/tienda">Tienda</NavLink>
-                <NavLink to="/donaciones">Donaciones</NavLink>
-                <NavLink to="/contacto">Contacto</NavLink>
+                <NavLink to="/" end>Inicio</NavLink>
+                <Link to="/#quienes-somos">Quiénes somos</Link>
+                <Link to="/#fundadores">Fundadores</Link>
             </nav>
 
-            <Link to="/carrito" className="navbar__cart">
-                Carrito
-                <span>{cartCount}</span>
+            <Link to="/donaciones" className="btn btn--primary">
+                Donar
             </Link>
         </header>
     );

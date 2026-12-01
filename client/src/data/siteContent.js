@@ -1,0 +1,109 @@
+/*
+ * ============================================================
+ *  CONTENIDO DE LA PÁGINA — Fundación Multiverso
+ * ============================================================
+ *  Aquí se cambia TODO el texto y las fotos del sitio.
+ *  No hace falta tocar ningún otro archivo.
+ *
+ *  FOTOS: copia las imágenes en  client/public/images/
+ *  y escribe aquí solo la ruta, por ejemplo: "/images/fundador-1.jpg"
+ *  Si una foto aún no existe, la página muestra un recuadro con la
+ *  inicial del nombre (no se rompe nada).
+ *
+ *  Todo lo que dice [PENDIENTE] es un texto de ejemplo que hay que
+ *  reemplazar por el real antes de publicar.
+ * ============================================================
+ */
+
+export const site = {
+    name: "Fundación Multiverso",
+    logo: "/logo-multiverso.png", // poner el archivo en client/public/
+    contactEmail: "", // ej: "contacto@fundacionmultiverso.org" (vacío = no se muestra)
+    instagram: "", // ej: "https://instagram.com/fundacionmultiverso"
+    whatsapp: "", // ej: "573001234567" (con 57, sin espacios ni +)
+};
+
+export const hero = {
+    eyebrow: "Fundación Multiverso",
+    title: "Cada persona es un universo. Juntos cuidamos de todos.",
+    text:
+        "Somos una fundación que acompaña a cuidadores, niños y personas con discapacidad, y a sus familias, para que nadie tenga que recorrer este camino solo.",
+    // Tarjeta destacada a la derecha del inicio
+    cardTitle: "Nadie cuida solo",
+    cardText:
+        "Creemos en una red de familias, cuidadores y voluntarios que se acompañan y se fortalecen entre sí.",
+};
+
+export const about = {
+    title: "Quiénes somos",
+    paragraphs: [
+        "[PENDIENTE] Fundación Multiverso nace del amor de una familia y de un grupo de personas que decidieron convertir su experiencia y sus ganas de ayudar en una red de apoyo para otras familias.",
+        "[PENDIENTE] Trabajamos en Colombia acompañando a cuidadores y a personas con discapacidad, brindando orientación, apoyo y espacios donde cada familia se sienta escuchada.",
+    ],
+};
+
+export const mission = {
+    title: "Misión",
+    text:
+        "[PENDIENTE] Escribir aquí la misión oficial de la fundación.",
+};
+
+export const vision = {
+    title: "Visión",
+    text:
+        "[PENDIENTE] Escribir aquí la visión oficial de la fundación.",
+};
+
+/* ---------- Los niños que inspiraron la fundación ---------- */
+export const inspiration = {
+    title: "Nuestra inspiración",
+    text:
+        "[PENDIENTE] Multiverso existe gracias a ellos. Su forma de ver el mundo nos enseñó que cada persona es un universo distinto que merece ser comprendido y cuidado.",
+    kids: [
+        {
+            name: "[PENDIENTE] Nombre",
+            photo: "/images/nino-1.jpg",
+            caption: "", // frase corta opcional debajo de la foto
+        },
+        {
+            name: "[PENDIENTE] Nombre",
+            photo: "/images/nino-2.jpg",
+            caption: "",
+        },
+    ],
+};
+
+/* ---------- Fundadores y su mensaje ---------- */
+export const founders = {
+    title: "Nuestros fundadores",
+    // Mensaje que dejaron por escrito (cada elemento es un párrafo)
+    message: [
+        "[PENDIENTE] Pegar aquí el mensaje escrito de los fundadores.",
+    ],
+    messageSignature: "— Fundadores de Multiverso",
+    people: [
+        // Agrega o quita personas copiando un bloque { ... }
+        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-1.jpg" },
+        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-2.jpg" },
+        { name: "[PENDIENTE] Nombre", role: "Fundador(a)", photo: "/images/fundador-3.jpg" },
+    ],
+};
+
+/* ---------- Donaciones ---------- */
+export const donations = {
+    title: "Haz tu donación",
+    text:
+        "Tu aporte, por pequeño que sea, nos ayuda a acompañar a más familias. Por ahora recibimos donaciones por transferencia a la siguiente cuenta:",
+    // Puedes poner una o varias cuentas (Bancolombia, Nequi, Daviplata...)
+    accounts: [
+        {
+            bank: "[PENDIENTE] Banco",
+            type: "[PENDIENTE] Ahorros / Corriente",
+            number: "[PENDIENTE] 000-000000-00",
+            holder: "[PENDIENTE] Fundación Multiverso",
+            id: "[PENDIENTE] NIT 000.000.000-0",
+        },
+    ],
+    afterText:
+        "Si quieres, envíanos el comprobante para agradecerte personalmente. ¡Gracias por ser parte de este multiverso!",
+};

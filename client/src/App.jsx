@@ -1,77 +1,29 @@
-import { Route, Routes } from "react-router";
+import { Navigate, Route, Routes } from "react-router";
 import Navbar from "./components/Navbar";
-import Cart from "./pages/Cart";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
 import Home from "./pages/Home";
-import ProductDetail from "./pages/ProductDetail";
-import Store from "./pages/Store";
-import Checkout from "./pages/Checkout";
+import Donations from "./pages/Donations";
 
-const ComingSoon = ({ title, text }) => {
-  return (
-    <main className="page">
-      <section className="page-card">
-        <span className="eyebrow">Próxima sección</span>
-        <h1>{title}</h1>
-        <p>{text}</p>
-      </section>
-    </main>
-  );
-};
-
+/*
+ * Versión de lanzamiento: solo Inicio y Donaciones.
+ * La tienda (Store, ProductDetail, Cart, Checkout) sigue en /pages
+ * pero está oculta. Para volver a activarla, recupera las rutas de
+ * esta versión anterior en git y levanta el backend (server/).
+ */
 const App = () => {
   return (
     <>
+      <ScrollToTop />
       <Navbar />
 
       <Routes>
         <Route path="/" element={<Home />} />
-
-        <Route
-          path="/fundacion"
-          element={
-            <ComingSoon
-              title="Fundación Multiverso"
-              text="Aquí construiremos la historia, misión, visión y propósito social de la fundación."
-            />
-          }
-        />
-
-        <Route path="/tienda" element={<Store />} />
-        <Route path="/tienda/:idOrSlug" element={<ProductDetail />} />
-        <Route path="/carrito" element={<Cart />} />
-
-        <Route path="/checkout" element={<Checkout />} />
-
-        <Route
-          path="/donaciones"
-          element={
-            <ComingSoon
-              title="Donaciones"
-              text="Aquí crearemos el formulario de donaciones simuladas para la demo fullstack."
-            />
-          }
-        />
-
-        <Route
-          path="/contacto"
-          element={
-            <ComingSoon
-              title="Contacto"
-              text="Aquí construiremos el formulario conectado al backend."
-            />
-          }
-        />
-
-        <Route
-          path="*"
-          element={
-            <ComingSoon
-              title="Página no encontrada"
-              text="La ruta que intentaste visitar no existe."
-            />
-          }
-        />
+        <Route path="/donaciones" element={<Donations />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+
+      <Footer />
     </>
   );
 };
