@@ -61,12 +61,12 @@ export const inspiration = {
         "[PENDIENTE] Multiverso existe gracias a ellos. Su forma de ver el mundo nos enseñó que cada persona es un universo distinto que merece ser comprendido y cuidado.",
     kids: [
         {
-            name: "[PENDIENTE] Nombre",
+            name: "Santiago Morales Vega",
             photo: "/images/nino-1.jpg",
             caption: "", // frase corta opcional debajo de la foto
         },
         {
-            name: "[PENDIENTE] Nombre",
+            name: "Yann Camilo Morales Vega",
             photo: "/images/nino-2.jpg",
             caption: "",
         },
