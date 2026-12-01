@@ -1109,3 +1109,14 @@ html {
         padding-left: 0;
     }
 }
+
+.navbar__logo {
+    width: auto;
+    height: 46px;
+}
+
+@media (max-width: 560px) {
+    .navbar__logo {
+        height: 32px;
+    }
+}

@@ -1,19 +1,23 @@
+import { useState } from "react";
 import { Link, NavLink } from "react-router";
 import { site } from "../data/siteContent";
 
 const Navbar = () => {
+    const [logoFailed, setLogoFailed] = useState(false);
+
     return (
         <header className="navbar">
             <Link to="/" className="navbar__brand">
-                <img
-                    src={site.logo}
-                    alt={`Logo ${site.name}`}
-                    className="navbar__logo"
-                    onError={(event) => {
-                        event.currentTarget.style.display = "none";
-                    }}
-                />
-                <span>Multiverso</span>
+                {logoFailed ? (
+                    <span>Multiverso</span>
+                ) : (
+                    <img
+                        src={site.logo}
+                        alt={site.name}
+                        className="navbar__logo"
+                        onError={() => setLogoFailed(true)}
+                    />
+                )}
             </Link>
 
             <nav className="navbar__links">
