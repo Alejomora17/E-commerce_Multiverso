@@ -29,29 +29,33 @@ export const hero = {
     text:
         "Somos una fundación que acompaña a cuidadores, niños y personas con discapacidad, y a sus familias, para que nadie tenga que recorrer este camino solo.",
     // Tarjeta destacada a la derecha del inicio
-    cardTitle: "Nadie cuida solo",
+    cardTitle: "Nuestro propósito",
     cardText:
-        "Creemos en una red de familias, cuidadores y voluntarios que se acompañan y se fortalecen entre sí.",
+        "Tejemos oportunidades para quienes cuidan y para quienes más lo necesitan.",
 };
 
 export const about = {
     title: "Quiénes somos",
     paragraphs: [
-        "[PENDIENTE] Fundación Multiverso nace del amor de una familia y de un grupo de personas que decidieron convertir su experiencia y sus ganas de ayudar en una red de apoyo para otras familias.",
-        "[PENDIENTE] Trabajamos en Colombia acompañando a cuidadores y a personas con discapacidad, brindando orientación, apoyo y espacios donde cada familia se sienta escuchada.",
+        "Fundación Multiverso nace de la experiencia de padres cuidadores y de personas que decidieron unirse para acompañar a otras familias. Sabemos lo que significa cuidar, y por eso entendemos que quien cuida también necesita ser cuidado.",
+        "En Fundación Multiverso creemos en un mundo donde el cuidado también se cuida, donde la inclusión es real y donde cada persona tiene la posibilidad de vivir con dignidad, autonomía y esperanza.",
     ],
 };
 
 export const mission = {
     title: "Misión",
-    text:
-        "[PENDIENTE] Escribir aquí la misión oficial de la fundación.",
+    // Cada elemento es un párrafo
+    text: [
+        "Trabajamos por mejorar la calidad de vida de personas con discapacidad, sus familias y cuidadores, promoviendo su bienestar integral, inclusión social y autonomía económica a través de proyectos sostenibles, humanos y transformadores.",
+        "Creemos en el poder del cuidado, la equidad y las oportunidades para todos.",
+    ],
 };
 
 export const vision = {
     title: "Visión",
-    text:
-        "[PENDIENTE] Escribir aquí la visión oficial de la fundación.",
+    text: [
+        "Ser una fundación referente en Colombia por transformar la vida de cuidadores y personas en condición de vulnerabilidad, generando modelos de proyectos sostenibles, inclusivos y replicables, que visibilicen el rol del cuidador y construyan una sociedad más justa, consciente y solidaria.",
+    ],
 };
 
 /* ---------- Los niños que inspiraron la fundación ---------- */

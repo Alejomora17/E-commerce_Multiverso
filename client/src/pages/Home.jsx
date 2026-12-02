@@ -44,11 +44,11 @@ const Home = () => {
             <section className="section mv-grid" id="mision">
                 <article className="page-card">
                     <span className="eyebrow">{mission.title}</span>
-                    <p>{mission.text}</p>
+                    {[].concat(mission.text).map((t, i) => <p key={i}>{t}</p>)}
                 </article>
                 <article className="page-card">
                     <span className="eyebrow">{vision.title}</span>
-                    <p>{vision.text}</p>
+                    {[].concat(vision.text).map((t, i) => <p key={i}>{t}</p>)}
                 </article>
             </section>
 
