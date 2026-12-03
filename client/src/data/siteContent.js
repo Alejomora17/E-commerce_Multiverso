@@ -20,7 +20,7 @@ export const site = {
     logo: "/logo-multiverso.png", // poner el archivo en client/public/
     contactEmail: "", // ej: "contacto@fundacionmultiverso.org" (vacío = no se muestra)
     instagram: "", // ej: "https://instagram.com/fundacionmultiverso"
-    whatsapp: "", // ej: "573001234567" (con 57, sin espacios ni +)
+    whatsapp: "573132536874", // ej: "573001234567" (con 57, sin espacios ni +)
 };
 
 export const hero = {
@@ -130,11 +130,11 @@ export const donations = {
     // Puedes poner una o varias cuentas (Bancolombia, Nequi, Daviplata...)
     accounts: [
         {
-            bank: "[PENDIENTE] Banco",
-            type: "[PENDIENTE] Ahorros / Corriente",
-            number: "[PENDIENTE] 000-000000-00",
-            holder: "[PENDIENTE] Fundación Multiverso",
-            id: "[PENDIENTE] NIT 000.000.000-0",
+            bank: "Bancolombia",
+            type: "Cuenta de ahorros",
+            number: "337-000068-90",
+            holder: "Fundación Multiverso",
+            id: "NIT 902.077.143",
         },
     ],
     afterText:
