@@ -210,7 +210,7 @@ button {
     background: rgba(23, 23, 31, 0.82);
     border-radius: 30px;
     padding: 34px;
-    box-shadow: 0 24px 90px rgba(0, 0, 0, 0.35);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
 }
 
 .hero-card span {
