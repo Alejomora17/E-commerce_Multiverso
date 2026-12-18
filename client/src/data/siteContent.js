@@ -91,7 +91,7 @@ export const founders = {
             photo: "/images/fundadora-leidy-vega.jpg",
             // Cada elemento de la lista es un párrafo
             message: [
-                "Soy madre de dos niños con discapacidad y cuidadora desde hace 21 años. A lo largo de este camino he vivido muchas etapas: años completamente dedicada a diagnósticos, clínicas y terapias; mucho tiempo en casa cuidando de mis hijos y, más recientemente, trabajando y desarrollando otros proyectos, sin dejar de lado mi rol de madre y cuidadora.",
+                "Soy madre de Juancho, Yapi y Santi, cuidadora desde hace 21 años. A lo largo de este camino he vivido muchas etapas: años completamente dedicada a diagnósticos, clínicas y terapias; mucho tiempo en casa cuidando de mis hijos. Ahora, trabajando y desarrollando otros proyectos, sin dejar de lado mi rol de madre y cuidadora.",
                 "Por eso sé lo que significa cuidar. Sé del amor, la entrega y los retos que implica, pero también he aprendido algo muy importante: quien cuida también necesita ser cuidado.",
                 "De esa experiencia, y de entender que no tenemos por qué vivir este camino solos, nace Multiverso: un espacio para acompañar, apoyar y crear nuevas posibilidades para quienes cuidan.",
             ],
