@@ -2,6 +2,7 @@ import { Navigate, Route, Routes } from "react-router";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import SocialFloat from "./components/SocialFloat";
 import Home from "./pages/Home";
 import Donations from "./pages/Donations";
 
@@ -24,6 +25,7 @@ const App = () => {
       </Routes>
 
       <Footer />
+      <SocialFloat />
     </>
   );
 };

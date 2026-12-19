@@ -5,6 +5,9 @@ const Footer = () => {
         <footer className="footer">
             <span>© {new Date().getFullYear()} {site.name}</span>
             <div className="footer__links">
+                {site.facebook && (
+                    <a href={site.facebook} target="_blank" rel="noreferrer">Facebook</a>
+                )}
                 {site.instagram && (
                     <a href={site.instagram} target="_blank" rel="noreferrer">Instagram</a>
                 )}

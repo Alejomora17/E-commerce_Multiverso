@@ -1200,3 +1200,54 @@ html {
         background: rgba(255, 255, 255, 0.04);
     }
 }
+
+/* ============ Botones flotantes de redes ============ */
+.social-float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 50;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-float__btn {
+    width: 54px;
+    height: 54px;
+    border-radius: 999px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-size: 1.45rem;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-float__btn:hover,
+.social-float__btn:focus-visible {
+    transform: translateY(-3px) scale(1.06);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+}
+
+.social-float__btn--fb {
+    background: #1877f2;
+}
+
+.social-float__btn--ig {
+    background: radial-gradient(circle at 30% 110%, #fdf497 0%, #fd5949 40%, #d6249f 65%, #285aeb 100%);
+}
+
+@media (max-width: 640px) {
+    .social-float {
+        right: 14px;
+        bottom: 14px;
+        gap: 10px;
+    }
+
+    .social-float__btn {
+        width: 48px;
+        height: 48px;
+        font-size: 1.3rem;
+    }
+}

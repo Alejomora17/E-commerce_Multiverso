@@ -19,7 +19,8 @@ export const site = {
     name: "Fundación Multiverso",
     logo: "/logo-multiverso.png", // poner el archivo en client/public/
     contactEmail: "", // ej: "contacto@fundacionmultiverso.org" (vacío = no se muestra)
-    instagram: "", // ej: "https://instagram.com/fundacionmultiverso"
+    instagram: "https://www.instagram.com/fundacion_multiverso",
+    facebook: "https://www.facebook.com/share/1KnHgzGsXe/",
     whatsapp: "573132536874", // ej: "573001234567" (con 57, sin espacios ni +)
 };
 
